@@ -1,5 +1,3 @@
-Welcome to the ithemes-webinar-test wiki!
-
-# Hello
+# Welcome to the ithemes-webinar-test wiki!
 
 ## Next heading
